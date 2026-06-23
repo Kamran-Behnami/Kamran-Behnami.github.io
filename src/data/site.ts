@@ -88,39 +88,37 @@ export const skillGroups = [
 ] as const;
 
 /**
- * Selected work.
- * 👉 Replace these placeholders with your real projects:
- *    - title, description, the tags, and the `demo` / `code` URLs.
- *    - Add a screenshot to /public/projects and set `image: "/projects/your-shot.png"`.
+ * Selected work — brand storefronts built & managed at OSKAR-UAE.
+ * Cover screenshots live in /public/projects.
  */
 export const projects = [
   {
-    title: "Project One",
+    title: "Green Lion",
     description:
-      "A short line about the UI / what it does. Swap this for a real project — what you built, the problem it solves, and the impact.",
-    tags: ["Next.js", "TypeScript", "Tailwind"],
-    image: "",
-    demo: "#",
+      "Consumer-electronics & lifestyle accessories brand — chargers, audio, power, and smart gadgets. I worked on the storefront front-end and web management: product pages, seasonal campaign sections, and a responsive, multi-language shop.",
+    tags: ["Odoo", "JavaScript", "SCSS"],
+    image: "/projects/greenlion.jpg",
+    demo: "https://greenlion.net",
     code: "#",
     featured: true,
   },
   {
-    title: "Project Two",
+    title: "Porodo",
     description:
-      "A short line about the design / experience. Describe the design system, interactions, or the Figma-to-code workflow.",
-    tags: ["React", "Figma", "Framer Motion"],
-    image: "",
-    demo: "#",
+      "Premium mobile & lifestyle tech accessories, spanning a house of sub-brands and a distributor program. I built and maintained front-end components and merchandising layouts across a large, multi-category catalog.",
+    tags: ["Odoo", "Bootstrap", "JavaScript"],
+    image: "/projects/porodo.jpg",
+    demo: "https://porodo.net",
     code: "#",
     featured: false,
   },
   {
-    title: "Project Three",
+    title: "Powerology",
     description:
-      "A short line about the build. Mention performance, accessibility, or any tricky engineering you're proud of.",
-    tags: ["Vue", "Sass", "Vite"],
-    image: "",
-    demo: "#",
+      "\"The Power Expert\" — power banks, chargers, audio, wearables, and everyday gadgets. I handled front-end development and web management across category browsing, featured sections, and retail + wholesale flows.",
+    tags: ["Odoo", "eCommerce", "HTML/CSS"],
+    image: "/projects/powerology.jpg",
+    demo: "https://powerology.me",
     code: "#",
     featured: false,
   },
