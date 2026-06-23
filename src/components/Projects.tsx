@@ -1,7 +1,8 @@
-import { FiExternalLink, FiGithub, FiFolder } from "react-icons/fi";
+import { FiExternalLink, FiGithub } from "react-icons/fi";
 import { projects } from "@/data/site";
 import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
+import ProjectGallery from "./ProjectGallery";
 
 function isReal(url: string) {
   return url && url !== "#";
@@ -21,23 +22,9 @@ export default function Projects() {
           {projects.map((p, i) => (
             <Reveal key={p.title} index={i} as="article">
               <div className="surface group flex h-full flex-col overflow-hidden transition-all duration-300 hover:-translate-y-1.5 hover:border-accent/40 hover:shadow-glow">
-                {/* Thumbnail / placeholder */}
+                {/* Thumbnail gallery / placeholder */}
                 <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-slate/10 bg-navy-800">
-                  {p.image ? (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img
-                      src={p.image}
-                      alt={`${p.title} preview`}
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                    />
-                  ) : (
-                    <div className="grid h-full w-full place-items-center bg-grid-faint bg-[size:24px_24px]">
-                      <FiFolder
-                        className="text-accent/40 transition-colors group-hover:text-accent-sky/60"
-                        size={44}
-                      />
-                    </div>
-                  )}
+                  <ProjectGallery images={p.images} title={p.title} />
                   {p.featured ? (
                     <span className="absolute left-3 top-3 chip">Featured</span>
                   ) : null}

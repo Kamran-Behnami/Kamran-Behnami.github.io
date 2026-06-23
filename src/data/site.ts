@@ -10,6 +10,7 @@ export const site = {
   location: "Shiraz, Iran",
   email: "k.behnami2079@gmail.com",
   availability: "Open to front-end roles & freelance",
+  resume: "/projects/Kamran_Behnami_CV_2026.pdf",
 
   // Rotating lines under the hero name (from the README typing banner).
   typing: [
@@ -97,7 +98,7 @@ export const projects = [
     description:
       "Consumer-electronics & lifestyle accessories brand — chargers, audio, power, and smart gadgets. I worked on the storefront front-end and web management: product pages, seasonal campaign sections, and a responsive, multi-language shop.",
     tags: ["Odoo", "JavaScript", "SCSS"],
-    image: "/projects/greenlion.jpg",
+    images: ["/projects/greenlion_01.jpg", "/projects/greenlion_02.jpg"],
     demo: "https://greenlion.net",
     code: "#",
     featured: true,
@@ -107,7 +108,11 @@ export const projects = [
     description:
       "Premium mobile & lifestyle tech accessories, spanning a house of sub-brands and a distributor program. I built and maintained front-end components and merchandising layouts across a large, multi-category catalog.",
     tags: ["Odoo", "Bootstrap", "JavaScript"],
-    image: "/projects/porodo.jpg",
+    images: [
+      "/projects/porodo_01.jpg",
+      "/projects/porodo_02.jpg",
+      "/projects/porodo_03.jpg",
+    ],
     demo: "https://porodo.net",
     code: "#",
     featured: false,
@@ -117,7 +122,7 @@ export const projects = [
     description:
       "\"The Power Expert\" — power banks, chargers, audio, wearables, and everyday gadgets. I handled front-end development and web management across category browsing, featured sections, and retail + wholesale flows.",
     tags: ["Odoo", "eCommerce", "HTML/CSS"],
-    image: "/projects/powerology.jpg",
+    images: ["/projects/powerology_01.jpg", "/projects/powerology_02.jpg"],
     demo: "https://powerology.me",
     code: "#",
     featured: false,

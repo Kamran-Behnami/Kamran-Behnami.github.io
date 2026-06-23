@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { HiArrowDown } from "react-icons/hi";
-import { FiMapPin } from "react-icons/fi";
+import { FiMapPin, FiDownload } from "react-icons/fi";
 import { site, socials } from "@/data/site";
 import { socialIcons } from "./icons";
 
@@ -122,10 +122,11 @@ export default function Hero() {
           {/* CTAs */}
           <motion.div variants={item} className="mt-9 flex flex-wrap gap-4">
             <a
-              href="#work"
-              className="rounded-lg bg-accent-gradient px-6 py-3 text-sm font-semibold text-navy shadow-glow transition-transform hover:-translate-y-0.5"
+              href={site.resume}
+              download
+              className="inline-flex items-center gap-2 rounded-lg bg-accent-gradient px-6 py-3 text-sm font-semibold text-navy shadow-glow transition-transform hover:-translate-y-0.5"
             >
-              View my work
+              <FiDownload size={16} /> Download Resume
             </a>
             <a
               href={`mailto:${site.email}`}
