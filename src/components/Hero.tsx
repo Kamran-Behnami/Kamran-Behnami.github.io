@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { HiArrowDown } from "react-icons/hi";
 import { FiMapPin } from "react-icons/fi";
@@ -62,12 +63,12 @@ export default function Hero() {
       id="top"
       className="relative flex min-h-screen items-center pt-16"
     >
-      <div className="container-px">
+      <div className="container-px flex flex-col items-start gap-10 lg:flex-row lg:items-start lg:justify-between lg:gap-14">
         <motion.div
           variants={container}
           initial="hidden"
           animate="show"
-          className="max-w-3xl"
+          className="order-2 max-w-2xl lg:order-1"
         >
           <motion.p
             variants={item}
@@ -152,6 +153,27 @@ export default function Hero() {
               );
             })}
           </motion.div>
+        </motion.div>
+
+        {/* Portrait */}
+        <motion.div
+          initial={{ opacity: 0, scale: 0.92 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.7, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
+          className="relative order-1 mx-auto shrink-0 self-center lg:order-2 lg:mx-0 lg:self-start"
+        >
+          <div
+            aria-hidden
+            className="absolute -inset-3 rounded-full bg-accent-gradient opacity-25 blur-2xl"
+          />
+          <Image
+            src="/profile.jpg"
+            alt={`${site.name} — portrait`}
+            width={320}
+            height={320}
+            priority
+            className="relative h-44 w-44 rounded-full border-2 border-accent/40 object-cover shadow-glow sm:h-56 sm:w-56 lg:h-72 lg:w-72"
+          />
         </motion.div>
       </div>
 
