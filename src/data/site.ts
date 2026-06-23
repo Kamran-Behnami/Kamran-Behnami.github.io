@@ -8,7 +8,7 @@ export const site = {
   firstName: "Kamran",
   roles: ["Front-End Developer", "Web Designer", "Product Manager"],
   location: "Shiraz, Iran",
-  email: "runbazaardxb@gmail.com",
+  email: "k.behnami2079@gmail.com",
   availability: "Open to front-end roles & freelance",
 
   // Rotating lines under the hero name (from the README typing banner).
@@ -146,7 +146,7 @@ export const socials = [
   {
     name: "Email",
     icon: "email",
-    url: "mailto:runbazaardxb@gmail.com",
+    url: "mailto:k.behnami2079@gmail.com",
     enabled: true,
   },
   { name: "Dribbble", icon: "dribbble", url: "#", enabled: false },
